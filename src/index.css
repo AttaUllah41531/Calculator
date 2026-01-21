@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@keyframes bg-pulse {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-bg-pulse {
+  background-size: 200% 200%;
+  animation: bg-pulse 10s ease infinite;
+}
+
+.btn {
+  @apply text-white text-xl py-4 rounded-lg transition-transform transform hover:scale-105 active:scale-95 hover:opacity-90;
+}
